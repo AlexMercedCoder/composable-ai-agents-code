@@ -42,12 +42,13 @@ PYTHONPATH=src python3 examples/ch02_baseline/run.py
 ```text
 docs/                    Architecture, book map, and implementation roadmap
 examples/ch02_baseline/  First working agent and its deliberate knots
+resources/               Public research resources, specs, and chapter reading lists
 src/composable_agents/   Shared contracts and assessment utilities
 tests/                   Offline tests for contracts and invariants
 verify.sh                One-command, no-network verification
 ```
 
-See [docs/book-map.md](docs/book-map.md) for the chapter-by-chapter plan and [docs/architecture.md](docs/architecture.md) for the reference architecture.
+See [docs/book-map.md](docs/book-map.md) for the chapter-by-chapter plan, [docs/architecture.md](docs/architecture.md) for the reference architecture, and [resources/README.md](resources/README.md) for research resources and primary specifications.
 
 ## Chapter snapshots
 
@@ -72,4 +73,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Bug reports that reproduce a contract vi
 
 ## License
 
-MIT License. See [LICENSE](LICENSE).
+MIT License. See [LICENSE](LICENSE). The book's text is not part of this repository and is not covered by this license.

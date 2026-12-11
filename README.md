@@ -1,0 +1,75 @@
+# Composable AI Agents
+
+Companion code for *Composable AI Agents: Building open, portable, and governable agentic systems* by Alex Merced.
+
+This repository turns the architecture described at [OpenAgenticPlatform.com](https://openagenticplatform.com/) into a cumulative, testable reference implementation. The book asks whether an agentic system is replaceable, inspectable, portable, bounded, grounded, and auditable. The code in this repository makes those properties observable through substitution, recovery, recombination, and audit exercises.
+
+## Project status
+
+Early scaffold. The proposal and chapter map exist, and the repository includes a deterministic Chapter 2 baseline plus the first contract and assessment primitives. Interfaces and paths may change before the first MEAP release. Stable chapter snapshots will be tagged once manuscript development begins.
+
+## What readers will build
+
+The capstone is an operations and research agent that investigates a failed business process, gathers evidence from documents and governed tables, proposes a remediation, requests approval for consequential actions, and produces a traceable report.
+
+The final repository will include:
+
+- a transparent minimal agent harness;
+- portable data, model, tool, identity, workflow, approval, and audit contracts;
+- hosted and local model adapters;
+- MCP-based tool connections and portable skills;
+- deterministic evaluation fixtures and provider-swap tests;
+- restart, duplicate-prevention, and exact-action approval exercises;
+- a second change-risk application assembled from existing capabilities;
+- LangGraph, Pi, and DeepSeek Harness comparison material where licensing permits.
+
+## Quick start
+
+Requirements: Python 3.12 or later. The initial scaffold uses only the standard library.
+
+```bash
+./verify.sh
+```
+
+Run the intentionally coupled baseline directly:
+
+```bash
+PYTHONPATH=src python3 examples/ch02_baseline/run.py
+```
+
+## Repository map
+
+```text
+docs/                    Architecture, book map, and implementation roadmap
+examples/ch02_baseline/  First working agent and its deliberate knots
+src/composable_agents/   Shared contracts and assessment utilities
+tests/                   Offline tests for contracts and invariants
+verify.sh                One-command, no-network verification
+```
+
+See [docs/book-map.md](docs/book-map.md) for the chapter-by-chapter plan and [docs/architecture.md](docs/architecture.md) for the reference architecture.
+
+## Chapter snapshots
+
+Each implementation chapter will receive two immutable tags:
+
+- `chNN-start`: the state readers begin with;
+- `chNN-complete`: the state after the chapter's exercise and checks pass.
+
+The `main` branch will track the latest reviewed state. Releases will record the manuscript edition, Python version, dependency lock, provider versions, and known behavioral differences.
+
+## Relationship to OpenAgenticPlatform
+
+[OpenAgenticPlatform](https://github.com/AlexMercedCoder/OpenAgenticPlatform) explains and scores the vendor-neutral architecture. This repository is the book's laboratory. It contains the cumulative application, failures, migrations, fixtures, and evidence needed to test the architecture without turning the reference site into a book-specific codebase.
+
+## Safety and cost
+
+The default verification path uses deterministic local stand-ins and requires no API keys. Exercises that call paid models or external systems will be opt-in, clearly labeled, capped by documented budgets, and separated from offline tests. Never commit credentials or production data.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Bug reports that reproduce a contract violation, portability regression, or mismatch between the book and repository are especially useful.
+
+## License
+
+MIT License. See [LICENSE](LICENSE).

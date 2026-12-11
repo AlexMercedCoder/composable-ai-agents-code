@@ -10,7 +10,7 @@
       "auditable"
     ],
     "passed": false,
-    "recommended_first_step": "Extract a governed evidence and semantic-definition boundary first (Chapter 4).",
+    "recommended_first_step": "Extract a governed evidence and semantic-definition boundary first.",
     "summary": "failed: replaceable, inspectable, portable, bounded, grounded, auditable",
     "system": "coupled-invoice-prototype"
   },

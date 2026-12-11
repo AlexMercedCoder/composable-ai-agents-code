@@ -6,7 +6,15 @@ This repository turns the architecture described at [OpenAgenticPlatform.com](ht
 
 ## Project status
 
-Early scaffold. The proposal and chapter map exist, and the repository includes a deterministic Chapter 2 baseline plus the first contract and assessment primitives. Interfaces and paths may change before the first MEAP release. Stable chapter snapshots will be tagged once manuscript development begins.
+Active development. Chapter 1 (`examples/ch01_scorecard/`) and the initial deterministic Chapter 2 fixture (`examples/ch02_baseline/`) are implemented and verified offline with Python 3.12's standard library. Later chapters listed in `docs/book-map.md` are planned and may move before their first tagged MEAP release.
+
+## Chapter 1 quick links
+
+- [Scorecard exercise README](examples/ch01_scorecard/README.md)
+- [Six-question architecture worksheet](examples/ch01_scorecard/worksheet.md)
+- [Sample profiles](examples/ch01_scorecard/profiles/)
+- [Complete verified output capture](examples/ch01_scorecard/captures/expected_output.txt)
+- [Chapter 1 primary reading list](resources/ch01-why-composable-agents-matter.md)
 
 ## What readers will build
 

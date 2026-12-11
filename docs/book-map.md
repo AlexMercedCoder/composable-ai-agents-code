@@ -4,7 +4,7 @@ This map keeps every chapter tied to a failure, an implementation change, and ob
 
 | Chapter | Repository focus | Proof readers produce |
 |---|---|---|
-| 1. Why composable agents matter | `docs/architecture.md`, assessment vocabulary | Architecture scorecard and adoption decision |
+| 1. Why composable agents matter | `examples/ch01_scorecard/`, `docs/architecture.md` | Architecture scorecard and adoption decision |
 | 2. Build a small agent and find the knots | `examples/ch02_baseline/` | Working baseline, dependency map, failed provider substitution |
 | 3. Design seams that teams can test | `contracts/`, `tests/contracts/` | Versioned contracts and substitution tests |
 | 4. Ground agents in trusted data and shared meaning | `services/evidence/`, `fixtures/semantics/` | Reconstructable evidence package |

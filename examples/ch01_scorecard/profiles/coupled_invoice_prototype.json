@@ -1,0 +1,14 @@
+{
+  "name": "coupled-invoice-prototype",
+  "expected_lifetime_months": 24,
+  "takes_consequential_actions": true,
+  "shared_across_teams": true,
+  "checks": {
+    "replaceable": false,
+    "inspectable": false,
+    "portable": false,
+    "bounded": false,
+    "grounded": false,
+    "auditable": false
+  }
+}

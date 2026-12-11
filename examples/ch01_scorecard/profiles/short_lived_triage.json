@@ -1,0 +1,14 @@
+{
+  "name": "short-lived-hackathon-triage",
+  "expected_lifetime_months": 2,
+  "takes_consequential_actions": false,
+  "shared_across_teams": false,
+  "checks": {
+    "replaceable": false,
+    "inspectable": true,
+    "portable": false,
+    "bounded": true,
+    "grounded": false,
+    "auditable": false
+  }
+}

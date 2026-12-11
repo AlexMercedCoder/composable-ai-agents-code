@@ -31,7 +31,15 @@ Requirements: Python 3.12 or later. The initial scaffold uses only the standard 
 ./verify.sh
 ```
 
-Run the intentionally coupled baseline directly:
+A clean offline run prints `passed 4, failed 0`.
+
+Run the Chapter 1 architecture scorecard:
+
+```bash
+PYTHONPATH=src python3 examples/ch01_scorecard/run.py
+```
+
+Run the intentionally coupled Chapter 2 baseline directly:
 
 ```bash
 PYTHONPATH=src python3 examples/ch02_baseline/run.py
@@ -41,6 +49,7 @@ PYTHONPATH=src python3 examples/ch02_baseline/run.py
 
 ```text
 docs/                    Architecture, book map, and implementation roadmap
+examples/ch01_scorecard/ Chapter 1 six-property scorecard and adoption exercise
 examples/ch02_baseline/  First working agent and its deliberate knots
 resources/               Public research resources, specs, and chapter reading lists
 src/composable_agents/   Shared contracts and assessment utilities

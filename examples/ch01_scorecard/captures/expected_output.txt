@@ -1,0 +1,30 @@
+[
+  {
+    "decision": "adopt_incrementally",
+    "failed_properties": [
+      "replaceable",
+      "inspectable",
+      "portable",
+      "bounded",
+      "grounded",
+      "auditable"
+    ],
+    "passed": false,
+    "recommended_first_step": "Extract a governed evidence and semantic-definition boundary first (Chapter 4).",
+    "summary": "failed: replaceable, inspectable, portable, bounded, grounded, auditable",
+    "system": "coupled-invoice-prototype"
+  },
+  {
+    "decision": "keep_deliberately_coupled",
+    "failed_properties": [
+      "replaceable",
+      "portable",
+      "grounded",
+      "auditable"
+    ],
+    "passed": false,
+    "recommended_first_step": "Skip full platform seams for now; revisit if lifetime, risk, or team sharing grows.",
+    "summary": "failed: replaceable, portable, grounded, auditable",
+    "system": "short-lived-hackathon-triage"
+  }
+]
